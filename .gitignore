@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# OS / editor
+.DS_Store
+*.log
+Thumbs.db
+
+# Environment (if you add secrets)
+.env
+.env.*.local
+
+# Electron / packagers (if generated)
+out/
+release/
+*.map
